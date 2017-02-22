@@ -50,6 +50,6 @@ The following example read some features from a Mircosoft SQL Server Spatial dat
 
 # Parameters
 ## OutputFolder
-One geojson file per dataset mapping will be generated and places in this folder.
-If you don't specify this parameter, the geojson files will be places in the programs startup directory.
+One geojson file per dataset mapping will be generated and placed in this folder.
+If you don't specify this parameter, the geojson files will be placed in the programs startup directory.
 

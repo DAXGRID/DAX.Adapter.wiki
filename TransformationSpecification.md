@@ -17,7 +17,7 @@ Which data writer specification to use.
 Which data reader specification to use.
 
 ### trimAllStringValues (optional)
-Setting this attribute to true, and all string values read from the data reader will be trimmed before they are send to the data writer.
+Setting this attribute to true, and all string values will be trimmed before they are written to the data writer.
 
 ### logFileName (optional)
 Setting this attribute to a filename, and all logging for this particular transformation specification will be put in the file specified.

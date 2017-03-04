@@ -20,7 +20,7 @@ Which data reader specification to use.
 Setting this attribute to true, and all string values will be trimmed before they are written to the data writer.
 
 ### suppressEmptyStringValues (optional)
-Setting this attribute to true, and all string values that is blank or blank after being trimmed will be suppressed. That is, they will not be transferred to the output data set.
+Setting this attribute to true, and all string values that is blank or blank after being trimmed will be suppressed. That is, they will not be transferred to the output dataset.
 
 ### logFileName (optional)
 Setting this attribute to a filename, and all logging for this particular transformation specification will be put in the file specified.
